@@ -3,7 +3,7 @@
    Même DA (crème + bleu, Playfair, pilules) en version
    plus douce, plus lisible et un peu plus moderne.
    Quand tu modifies ce fichier, augmente le numéro "?v="
-   dans les pages HTML (style.css?v=2 → ?v=3…).
+   dans les pages HTML (style.css?v=3 → ?v=4…).
    ========================================================= */
 
 :root {
@@ -868,24 +868,24 @@ h1, h2, h3 {
 
 .footer-brand {
     display: inline-block;
+    position: relative;
     text-align: left;
 }
 
-.footer-brand-title {
-    font-family: var(--font-title);
-    font-size: 2.2rem;
-    line-height: 0.95;
-    color: var(--blue-brand);
-    letter-spacing: 1px;
+.footer-logo {
+    width: 230px;
+    height: auto;
 }
 
 .footer-brand-year {
     font-family: var(--font-script);
     font-weight: 700;
-    font-size: 2rem;
+    font-size: 2.4rem;
     color: var(--blue-brand);
-    margin: -6px 0 0 80px;
     line-height: 1;
+    text-align: right;
+    margin-top: -4px;
+    transform: rotate(-6deg);
 }
 
 .footer-info {
@@ -1177,8 +1177,8 @@ body .reveal.is-visible { opacity: 1; transform: none; }
 @keyframes lb-zoom { from { opacity: 0; transform: scale(.92); } }
 
 /* Pied de page : la signature "2026" s'écrit à l'apparition */
-body .footer-brand-year.reveal { transform: translateX(-14px); clip-path: inset(0 100% 0 0); transition: clip-path 1.2s ease .2s, opacity .4s ease, transform .8s ease; }
-body .footer-brand-year.reveal.is-visible { clip-path: inset(0 0 0 0); transform: none; }
+body .footer-brand-year.reveal { transform: rotate(-6deg) translateX(-14px); clip-path: inset(0 100% 0 0); transition: clip-path 1.2s ease .2s, opacity .4s ease, transform .8s ease; }
+body .footer-brand-year.reveal.is-visible { clip-path: inset(0 0 0 0); transform: rotate(-6deg); }
 
 @media (max-width: 760px) {
     .film-strip { margin-bottom: 32px; padding: 20px 0; }

@@ -36,6 +36,12 @@
         });
     });
 
+    /* Année du pied de page : suit la date de l'appareil (2027 l'an prochain, etc.) */
+    var year = String(new Date().getFullYear());
+    document.querySelectorAll('[data-current-year]').forEach(function (el) {
+        el.textContent = year;
+    });
+
     /* Horaires : met en avant le jour actuel */
     var today = new Date().getDay(); /* 0 = dimanche */
     var row = document.querySelector('.schedule [data-day="' + today + '"]');
