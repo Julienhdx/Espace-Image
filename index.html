@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Espace Image - Laboratoire Photographique à Jette</title>
+    <meta name="description" content="Laboratoire photographique à Jette : photos d'identité sans rendez-vous, développement de pellicules, tirages, studio photo.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=IBM+Plex+Mono:wght@400;500&family=Playfair+Display:wght@400;700&family=Yeseva+One&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="image/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="image/favicon-192.png">
+    <link rel="apple-touch-icon" href="image/apple-touch-icon.png">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="site.js" defer></script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Menu principal">
+    <div class="nav-container">
+        <a href="index.html" class="nav-brand">
+            <img src="image/logo.png" alt="Logo Espace Image" class="nav-logo">
+            <span class="nav-brand-name">Espace Image</span>
+        </a>
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="nav-links"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg> Menu</button>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="studio.html">Studio Photo</a></li>
+            <li><a href="https://mobilephotokiosk.app/shop/3255">Commandez en ligne</a></li>
+            <li><a href="transfert.html">Transfert vidéo</a></li>
+            <li class="dropdown">
+                <button type="button" class="dropbtn" aria-expanded="false">Photo d'identité <svg class="chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="dropdown-content">
+                    <a href="photo-bebe.html">Photo d'identité pour nouveau-né</a>
+                    <a href="photo-domicile.html">Photos d'identité à domicile</a>
+                </div>
+            </li>
+            <li class="dropdown">
+                <button type="button" class="dropbtn" aria-expanded="false">Tarifs <svg class="chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="dropdown-content">
+                    <a href="Tarifs-photo-identite.html">Tarifs photo d’identité</a>
+                    <a href="Tarifs-argentique-couleur.html">Tarifs argentique couleur</a>
+                    <a href="Tarifs-argentique-noir.html">Tarifs argentique noir &amp; blanc</a>
+                    <a href="Tarifs-tirage.html">Tarifs tirage photos</a>
+                    <a href="Tarifs-cadeaux.html">Tarifs cadeaux photos</a>
+                    <a href="Tarifs-mureaux.html">Tarifs supports muraux</a>
+                </div>
+            </li>
+        </ul>
+    </div>
+</nav>
+
+<main class="container">
+
+    <!-- EN-TÊTE ET PRÉSENTATION -->
+    <header class="hero">
+        <span class="eyebrow">Laboratoire photographique · Jette</span>
+        <h1 class="hero-title">Espace Image</h1>
+        <p class="lead">
+            Laboratoire photographique à Jette : photos d'identité sans rendez-vous, développement de pellicules couleurs et noir &amp; blanc, tirages numériques, retouches d'images anciennes et objets personnalisés.
+        </p>
+        <div class="hero-actions" style="margin-top: 28px;">
+            <a class="btn btn-primary" href="tel:024269311"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> Appeler le 02 426 93 11</a>
+            <a class="btn btn-outline" href="#carte"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Nous trouver</a>
+        </div>
+    </header>
+
+    <!-- RACCOURCIS -->
+    <nav class="services" aria-label="Nos services">
+        <a class="service-link" href="Tarifs-photo-identite.html">
+            <strong>Photo d'identité</strong>
+            <span>Sans rendez-vous, aux normes de la commune</span>
+            <span class="arrow">Voir les tarifs →</span>
+        </a>
+        <a class="service-link" href="Tarifs-argentique-couleur.html">
+            <strong>Pellicules</strong>
+            <span>Développement couleur et noir &amp; blanc</span>
+            <span class="arrow">Voir les tarifs →</span>
+        </a>
+        <a class="service-link" href="Tarifs-tirage.html">
+            <strong>Tirages</strong>
+            <span>Vos photos numériques sur papier</span>
+            <span class="arrow">Voir les tarifs →</span>
+        </a>
+        <a class="service-link" href="studio.html">
+            <strong>Le studio</strong>
+            <span>Portraits, famille, naissance, animaux</span>
+            <span class="arrow">Voir les packs →</span>
+        </a>
+    </nav>
+
+    <div class="split-section">
+
+        <section class="card-da" aria-labelledby="titre-horaires">
+            <h2 class="section-title" id="titre-horaires"><small>nos</small>horaires</h2>
+            <ul class="schedule">
+                <li data-day="1"><span class="day">Lundi</span><span class="time">10h – 18h</span></li>
+                <li data-day="2"><span class="day">Mardi</span><span class="time">10h – 18h</span></li>
+                <li data-day="3"><span class="day">Mercredi</span><span class="time">10h – 18h</span></li>
+                <li data-day="4"><span class="day">Jeudi</span><span class="time">10h – 18h</span></li>
+                <li data-day="5"><span class="day">Vendredi</span><span class="time">10h – 18h</span></li>
+                <li data-day="6"><span class="day">Samedi</span><span class="time">10h – 16h</span></li>
+                <li data-day="0" class="closed"><span class="day">Dimanche</span><span class="time">fermé</span></li>
+            </ul>
+        </section>
+
+        <section class="card-da" aria-labelledby="titre-contact">
+            <h2 class="section-title" id="titre-contact"><small>nous</small>contacter</h2>
+            <ul class="contact-list">
+                <li class="contact-item">
+                    <span class="pill">Téléphone</span>
+                    <div class="value"><a href="tel:024269311">02 426 93 11</a></div>
+                </li>
+                <li class="contact-item">
+                    <span class="pill">Mail</span>
+                    <div class="value"><a href="mailto:info@espaceimage.be">info@espaceimage.be</a></div>
+                </li>
+                <li class="contact-item">
+                    <span class="pill">Site internet</span>
+                    <div class="value"><a href="https://www.espaceimage.be">www.espaceimage.be</a></div>
+                </li>
+                <li class="contact-item">
+                    <span class="pill">Adresse</span>
+                    <div class="value"><a href="#carte">26, Rue Ferdinand Lenoir<br>1090 Jette</a></div>
+                </li>
+            </ul>
+        </section>
+
+    </div>
+
+    <section id="carte" class="map-container" aria-label="Plan d'accès">
+        <iframe
+            title="Plan : 26 Rue Ferdinand Lenoir, 1090 Jette"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2517.514757041793!2d4.328325115747683!3d50.87843487953683!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c3c3a9f023b499%3A0xc368a51bc9785834!2sRue%20Ferdinand%20Lenoir%2026%2C%201090%20Jette!5e0!3m2!1sfr!2sbe!4v1700000000000!5m2!1sfr!2sbe"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </section>
+
+    <section class="social-block">
+        <h2 class="social-text">
+            tu comptes publier tes photos sur tes réseaux ?<br>
+            n'hésite pas à nous identifier ou à nous mentionner en story
+        </h2>
+        <p class="social-mention">
+            <em>"développé chez @espace_image"</em><br>
+            ou encore <em>"🎞️ : @espace_image"</em><br>
+            ou comme bon te semble<br><br>
+            et si jamais, tu peux aussi nous suivre sur nos différents réseaux
+        </p>
+        <div class="social-links">
+            <a class="btn btn-outline" href="https://www.instagram.com/espace_image" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.4A4 4 0 1 1 12.6 8 4 4 0 0 1 16 11.4z"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg> @espace_image</a>
+            <a class="btn btn-outline" href="https://www.facebook.com/EspaceImageJette" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg> Espace Image</a>
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="footer-brand">
+        <div class="footer-brand-title">ESPACE<br>IMAGE</div>
+        <div class="footer-brand-year">2026</div>
+    </div>
+    <p class="footer-info">26, Rue Ferdinand Lenoir · 1090 Jette · <a href="tel:024269311">02 426 93 11</a></p>
+    <p class="footer-rights">© Tous droits réservés</p>
+</footer>
+
+</body>
+</html>
