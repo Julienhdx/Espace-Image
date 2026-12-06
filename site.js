@@ -1,4 +1,5 @@
 /* ESPACE IMAGE — petits comportements communs à toutes les pages */
+/* Quand tu modifies ce fichier, augmente le numéro "?v=" dans les pages HTML pour que les navigateurs prennent la nouvelle version. */
 (function () {
     var navbar = document.querySelector('.navbar');
     var toggle = document.querySelector('.menu-toggle');
