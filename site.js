@@ -76,4 +76,52 @@
             if (e.key === 'Escape' && box.classList.contains('open')) hide();
         });
     }
+    /* ---------- Animations ---------- */
+    var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    /* Barre de menu qui s'affine quand on descend */
+    if (navbar) {
+        var onScroll = function () { navbar.classList.toggle('scrolled', window.scrollY > 40); };
+        window.addEventListener('scroll', onScroll, { passive: true });
+        onScroll();
+    }
+
+    /* Les blocs apparaissent en douceur pendant le défilement */
+    if (!calm && 'IntersectionObserver' in window) {
+        var targets = document.querySelectorAll(
+            '.service-link, .split-section > *, .map-container, .social-block, ' +
+            '.studio-card, .pack-card, .pack-complet, .tarif-item, .content-box, ' +
+            '.gallery img, .cta-band, .note-box, .reminder-box, .help-line, .footer-brand-year'
+        );
+        var seen = new IntersectionObserver(function (entries) {
+            entries.forEach(function (en) {
+                if (en.isIntersecting) {
+                    var el = en.target.revealTarget || en.target;
+                    el.classList.add('is-visible');
+                    seen.unobserve(el);
+                    /* Une fois apparu, on rend la main aux effets de survol */
+                    setTimeout(function () {
+                        el.classList.remove('reveal', 'is-visible');
+                        el.style.removeProperty('--delay');
+                    }, 1500);
+                }
+            });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+        targets.forEach(function (el) {
+            /* Ce qui est déjà visible à l'ouverture reste tel quel (pas de clignotement) */
+            if (el.getBoundingClientRect().top < window.innerHeight * 0.9) return;
+            /* Petit décalage entre voisins d'une même grille */
+            var i = Array.prototype.indexOf.call(el.parentNode.children, el);
+            el.style.setProperty('--delay', (Math.min(i, 5) * 0.08) + 's');
+            el.classList.add('reveal');
+            /* "2026" est masqué au départ : on surveille son parent à la place */
+            if (el.classList.contains('footer-brand-year')) {
+                el.parentNode.revealTarget = el;
+                seen.observe(el.parentNode);
+            } else {
+                seen.observe(el);
+            }
+        });
+    }
 })();
