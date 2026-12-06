@@ -3,7 +3,7 @@
    Même DA (crème + bleu, Playfair, pilules) en version
    plus douce, plus lisible et un peu plus moderne.
    Quand tu modifies ce fichier, augmente le numéro "?v="
-   dans les pages HTML (style.css?v=3 → ?v=4…).
+   dans les pages HTML (style.css?v=4 → ?v=5…).
    ========================================================= */
 
 :root {
@@ -878,13 +878,14 @@ h1, h2, h3 {
 }
 
 .footer-brand-year {
-    font-family: var(--font-script);
-    font-weight: 700;
-    font-size: 2.4rem;
-    color: var(--blue-brand);
+    /* même esprit que les lettres du logo : haute, serrée, bleu vif */
+    font-family: 'Anton', 'Impact', sans-serif;
+    font-size: 2.6rem;
+    letter-spacing: 0.02em;
+    color: #1E00FF;
     line-height: 1;
     text-align: right;
-    margin-top: -4px;
+    margin-top: 6px;
     transform: rotate(-6deg);
 }
 
