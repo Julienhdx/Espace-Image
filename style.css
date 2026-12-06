@@ -2,6 +2,8 @@
    ESPACE IMAGE — Feuille de style commune
    Même DA (crème + bleu, Playfair, pilules) en version
    plus douce, plus lisible et un peu plus moderne.
+   Quand tu modifies ce fichier, augmente le numéro "?v="
+   dans les pages HTML (style.css?v=2 → ?v=3…).
    ========================================================= */
 
 :root {
