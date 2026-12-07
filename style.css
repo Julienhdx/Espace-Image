@@ -1149,7 +1149,6 @@ h1, h2, h3 {
 }
 .legal-list dt { font-weight: 700; color: var(--blue-dark); }
 .legal-update { font-family: var(--font-mono); font-size: .8rem; color: var(--ink-soft); }
-.a-completer { background: #FDE7E4; color: var(--red-brand); font-weight: 700; border-radius: 6px; padding: 0 6px; }
 @media (max-width: 760px) {
     .legal-list { grid-template-columns: 1fr; gap: 2px; }
     .legal-list dd { margin-bottom: 10px; }
