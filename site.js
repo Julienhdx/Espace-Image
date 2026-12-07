@@ -118,6 +118,18 @@
         });
     }
 
+    /* Bouton "Copier l'adresse" (pour ceux dont le bouton mail ne s'ouvre pas) */
+    document.querySelectorAll('.copy-mail').forEach(function (b) {
+        if (!navigator.clipboard) { b.hidden = true; return; }
+        b.addEventListener('click', function () {
+            navigator.clipboard.writeText(b.getAttribute('data-copy')).then(function () {
+                b.textContent = 'Adresse copiée ✓';
+                b.classList.add('copied');
+                setTimeout(function () { b.textContent = "Copier l'adresse"; b.classList.remove('copied'); }, 2500);
+            });
+        });
+    });
+
     /* ---------- Animations ---------- */
     var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -149,7 +161,7 @@
         var targets = document.querySelectorAll(
             '.service-link, .split-section > *, .map-container, .social-block, ' +
             '.studio-card, .pack-card, .pack-complet, .tarif-item, .content-box, ' +
-            '.gallery img, .cta-band, .note-box, .reminder-box, .help-line, .footer-brand-year'
+            '.gallery img, .cta-band, .note-box, .reminder-box, .help-line, .send-box, .footer-brand-year'
         );
         var seen = new IntersectionObserver(function (entries) {
             entries.forEach(function (en) {
