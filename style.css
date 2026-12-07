@@ -3,8 +3,101 @@
    Même DA (crème + bleu, Playfair, pilules) en version
    plus douce, plus lisible et un peu plus moderne.
    Quand tu modifies ce fichier, augmente le numéro "?v="
-   dans les pages HTML (style.css?v=5 → ?v=6…).
+   dans les pages HTML (style.css?v=6 → ?v=7…).
    ========================================================= */
+
+/* =========================================
+   POLICES — hébergées avec le site (dossier fonts/),
+   aucune connexion à Google. Licence SIL Open Font License.
+   ========================================= */
+@font-face {
+    font-family: 'Anton';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('fonts/anton-400.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: 'Dancing Script';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url('fonts/dancing-script-700.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: 'IBM Plex Mono';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('fonts/ibm-plex-mono-400.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: 'IBM Plex Mono';
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url('fonts/ibm-plex-mono-500.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: 'Playfair Display';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('fonts/playfair-display-400.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: 'Playfair Display';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url('fonts/playfair-display-400.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: 'Source Sans 3';
+    font-style: italic;
+    font-weight: 400;
+    font-display: swap;
+    src: url('fonts/source-sans-3-400-italic.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: 'Source Sans 3';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('fonts/source-sans-3-400.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: 'Source Sans 3';
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url('fonts/source-sans-3-400.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: 'Source Sans 3';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url('fonts/source-sans-3-400.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: 'Yeseva One';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('fonts/yeseva-one-400.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
 
 :root {
     /* Couleurs (bleu adouci, moins "électrique") */
@@ -440,6 +533,130 @@ h1, h2, h3 {
     box-shadow: var(--shadow);
 }
 .map-container iframe { width: 100%; height: 100%; border: 0; }
+
+/* Plan maison (remplace la carte Google : aucun cookie) */
+.map-plan {
+    position: relative;
+    height: 420px;
+    background: var(--bg-cream);
+    --map-w: 1250px;   /* largeur du plan : plus petit = vue plus large */
+    --shop-y: 50%;     /* hauteur de la boutique dans le cadre */
+}
+.map-img {
+    position: absolute;
+    left: 50%;
+    top: var(--shop-y);
+    width: var(--map-w);
+    max-width: none;
+    height: auto;
+    transform: translate(-50%, -50%);   /* la boutique (centre du plan) tombe sur l'épingle */
+}
+
+/* Épingle avec le logo, pointe exactement sur la boutique */
+.map-pin {
+    position: absolute;
+    left: 50%;
+    top: var(--shop-y);
+    width: 64px;
+    height: 78px;
+    margin: -78px 0 0 -32px;
+    pointer-events: none;
+}
+.map-pin-head {
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 64px;
+    border-radius: 50% 50% 50% 0;
+    transform: rotate(-45deg);
+    background: var(--blue-brand);
+    box-shadow: 0 8px 18px rgba(28, 36, 128, .35);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.map-pin-head img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: var(--bg-cream);
+    object-fit: cover;
+    transform: rotate(45deg);
+}
+.map-pin::after {                /* onde qui pulse au sol */
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: -6px;
+    width: 18px;
+    height: 8px;
+    margin-left: -9px;
+    border-radius: 50%;
+    background: rgba(39, 50, 166, .35);
+    animation: pin-ground 2s ease-out infinite;
+}
+@keyframes pin-ground {
+    0%   { transform: scale(.6); opacity: .9; }
+    100% { transform: scale(3.2); opacity: 0; }
+}
+/* L'épingle tombe en place quand le plan apparaît (géré par site.js) */
+.map-plan.pin-wait .map-pin { opacity: 0; }
+.map-plan.pin-in .map-pin { animation: pin-drop .9s cubic-bezier(.3,1.5,.5,1) both; }
+@keyframes pin-drop {
+    0%   { opacity: 0; transform: translateY(-90px); }
+    60%  { opacity: 1; }
+    100% { opacity: 1; transform: none; }
+}
+
+/* Carte d'adresse posée sur le plan */
+.map-card {
+    position: absolute;
+    left: 22px;
+    bottom: 22px;
+    max-width: 320px;
+    background: var(--paper);
+    border: 1.5px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: 0 10px 30px rgba(28, 36, 128, .14);
+    padding: 20px 22px;
+}
+.map-card-title { font-size: 1.6rem; margin-bottom: 4px; }
+.map-card-address { font-size: 1.05rem; line-height: 1.4; margin-bottom: 14px; }
+.map-card .btn { min-height: 46px; padding: 10px 20px; font-size: 1rem; width: 100%; white-space: nowrap; }
+
+.map-credit {
+    position: absolute;
+    right: 8px;
+    bottom: 6px;
+    font-family: var(--font-mono);
+    font-size: .68rem;
+    color: var(--ink-soft);
+    background: rgba(251, 247, 241, .85);
+    padding: 2px 8px;
+    border-radius: 50px;
+    text-decoration: none;
+}
+.map-credit:hover { color: var(--blue-brand); }
+
+/* Fenêtre "vous quittez le site" */
+.leave-dialog {
+    margin: auto;
+    width: min(92vw, 460px);
+    border: 1.5px solid var(--line);
+    border-radius: 22px;
+    background: var(--paper);
+    color: var(--ink);
+    padding: 30px 28px 26px;
+    box-shadow: 0 24px 60px rgba(20, 22, 40, .35);
+    text-align: center;
+}
+.leave-dialog::backdrop { background: rgba(20, 22, 40, .55); }
+.leave-dialog[open] { animation: lb-zoom .3s cubic-bezier(.2,.7,.2,1); }
+.leave-dialog .eyebrow { margin-bottom: 12px; }
+.leave-dialog h2 { font-size: 1.8rem; margin-bottom: 10px; }
+.leave-dialog p { color: var(--ink-soft); margin-bottom: 22px; }
+.leave-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.leave-actions .btn { flex: 1 1 180px; min-height: 48px; padding: 10px 18px; font-size: 1rem; }
+.leave-actions button.btn { cursor: pointer; font-family: var(--font-text); }
 
 /* Réseaux */
 .social-block {
@@ -896,6 +1113,48 @@ h1, h2, h3 {
 }
 .footer-info a { color: var(--ink-soft); }
 
+.footer-legal {
+    margin-top: 10px;
+    font-size: 0.95rem;
+    color: var(--ink-soft);
+}
+.footer-legal a { color: var(--blue-brand); font-weight: 600; }
+
+/* Page mentions légales */
+.legal-toc {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 18px;
+    margin-bottom: 24px;
+}
+.legal-toc a {
+    border: 1.5px solid var(--blue-brand);
+    border-radius: 50px;
+    padding: 6px 14px;
+    font-family: var(--font-mono);
+    font-size: .78rem;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: background-color .2s ease, color .2s ease;
+}
+.legal-toc a:hover { background: var(--blue-brand); color: var(--bg-cream); }
+.legal { scroll-margin-top: 100px; }
+.legal p + p, .legal p + .check-list, .legal .check-list + p { margin-top: 12px; }
+.legal-list {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 10px 22px;
+}
+.legal-list dt { font-weight: 700; color: var(--blue-dark); }
+.legal-update { font-family: var(--font-mono); font-size: .8rem; color: var(--ink-soft); }
+.a-completer { background: #FDE7E4; color: var(--red-brand); font-weight: 700; border-radius: 6px; padding: 0 6px; }
+@media (max-width: 760px) {
+    .legal-list { grid-template-columns: 1fr; gap: 2px; }
+    .legal-list dd { margin-bottom: 10px; }
+}
+
 .footer-rights {
     font-family: var(--font-mono);
     font-size: 0.75rem;
@@ -1015,6 +1274,10 @@ h1, h2, h3 {
     .complet-stat-row { border-radius: 16px; }
     .gallery { grid-template-columns: 1fr 1fr; }
     .hero-actions .btn { width: 100%; max-width: 340px; }
+    .map-plan { height: 520px; --map-w: 860px; --shop-y: 36%; }
+    .map-card { left: 12px; right: 12px; bottom: 34px; max-width: none; padding: 16px 18px; }
+    .map-card-title { font-size: 1.35rem; }
+    .map-card-address { margin-bottom: 10px; }
 }
 
 /* =========================================

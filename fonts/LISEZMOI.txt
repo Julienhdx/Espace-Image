@@ -1,0 +1,13 @@
+Polices utilisées par le site Espace Image, hébergées avec le site
+(aucune connexion à Google Fonts n'est faite par les visiteurs).
+
+Toutes sont sous licence libre SIL Open Font License 1.1
+(https://openfontlicense.org), qui autorise l'usage commercial
+et l'hébergement sur son propre site :
+
+- Anton ............... https://fonts.google.com/specimen/Anton
+- Dancing Script ...... https://fonts.google.com/specimen/Dancing+Script
+- IBM Plex Mono ....... https://fonts.google.com/specimen/IBM+Plex+Mono
+- Playfair Display .... https://fonts.google.com/specimen/Playfair+Display
+- Source Sans 3 ....... https://fonts.google.com/specimen/Source+Sans+3
+- Yeseva One .......... https://fonts.google.com/specimen/Yeseva+One

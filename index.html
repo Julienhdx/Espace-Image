@@ -6,17 +6,14 @@
     <title>Espace Image - Laboratoire Photographique à Jette</title>
     <meta name="description" content="Laboratoire photographique à Jette : photos d'identité sans rendez-vous, développement de pellicules, tirages, studio photo.">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Dancing+Script:wght@700&family=IBM+Plex+Mono:wght@400;500&family=Playfair+Display:wght@400;700&family=Yeseva+One&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="image/favicon-32.png">
     <link rel="icon" type="image/png" sizes="192x192" href="image/favicon-192.png">
     <link rel="apple-touch-icon" href="image/apple-touch-icon.png">
 
-    <link rel="stylesheet" href="style.css?v=5">
-    <script src="site.js?v=5" defer></script>
+    <link rel="stylesheet" href="style.css?v=6">
+    <script src="site.js?v=6" defer></script>
 </head>
 <body>
 
@@ -141,14 +138,17 @@
 
     </div>
 
-    <section id="carte" class="map-container" aria-label="Plan d'accès">
-        <iframe
-            title="Plan : 26 Rue Ferdinand Lenoir, 1090 Jette"
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2517.514757041793!2d4.328325115747683!3d50.87843487953683!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c3c3a9f023b499%3A0xc368a51bc9785834!2sRue%20Ferdinand%20Lenoir%2026%2C%201090%20Jette!5e0!3m2!1sfr!2sbe!4v1700000000000!5m2!1sfr!2sbe"
-            allowfullscreen=""
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade">
-        </iframe>
+    <!-- PLAN (dessiné pour le site, aucun service externe chargé) -->
+    <section id="carte" class="map-container map-plan" aria-labelledby="titre-plan">
+        <img class="map-img" src="image/plan-espace-image.svg" width="1400" height="1000" loading="lazy"
+             alt="Plan du quartier : Espace Image se trouve au 26 rue Ferdinand Lenoir à Jette, entre la rue Léon Theodor et le boulevard de Smet de Naeyer.">
+        <div class="map-pin" aria-hidden="true"><span class="map-pin-head"><img src="image/logo.png" alt=""></span></div>
+        <div class="map-card">
+            <h2 class="map-card-title" id="titre-plan">Nous trouver</h2>
+            <p class="map-card-address">26, Rue Ferdinand Lenoir<br>1090 Jette</p>
+            <a class="btn btn-primary map-open" href="https://www.google.com/maps/dir/?api=1&amp;destination=Rue%20Ferdinand%20Lenoir%2026%2C%201090%20Jette" target="_blank" rel="noopener" data-external="Google Maps"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l19-9-9 19-2-8-8-2z"/></svg> Itinéraire Google Maps</a>
+        </div>
+        <a class="map-credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© contributeurs OpenStreetMap</a>
     </section>
 
     <section class="social-block">
@@ -176,6 +176,7 @@
         <div class="footer-brand-year" data-current-year>2026</div>
     </div>
     <p class="footer-info">26, Rue Ferdinand Lenoir · 1090 Jette · <a href="tel:024269311">02 426 93 11</a></p>
+    <p class="footer-legal"><a href="mentions-legales.html">Mentions légales &amp; vie privée</a> · Aucun cookie</p>
     <p class="footer-rights">© Tous droits réservés</p>
 </footer>
 
