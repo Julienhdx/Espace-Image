@@ -3,7 +3,7 @@
    Même DA (crème + bleu, Playfair, pilules) en version
    plus douce, plus lisible et un peu plus moderne.
    Quand tu modifies ce fichier, augmente le numéro "?v="
-   dans les pages HTML (style.css?v=7 → ?v=8…).
+   dans les pages HTML (style.css?v=8 → ?v=9…).
    ========================================================= */
 
 /* =========================================
@@ -636,6 +636,18 @@ h1, h2, h3 {
     text-decoration: none;
 }
 .map-credit:hover { color: var(--blue-brand); }
+
+/* Page 404 */
+.error-code {
+    font-family: 'Anton', 'Impact', sans-serif;
+    font-size: clamp(6rem, 22vw, 11rem);
+    line-height: 1;
+    color: #1E00FF;
+    letter-spacing: .02em;
+    margin: 6px 0 4px;
+    transform: rotate(-4deg);
+    animation: develop 1.6s ease-out both;
+}
 
 /* Envoi de photo par e-mail (remplace l'ancien formulaire) */
 .send-box {
