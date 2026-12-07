@@ -11,8 +11,8 @@
     <link rel="icon" type="image/png" sizes="192x192" href="image/favicon-192.png">
     <link rel="apple-touch-icon" href="image/apple-touch-icon.png">
 
-    <link rel="stylesheet" href="style.css?v=6">
-    <script src="site.js?v=6" defer></script>
+    <link rel="stylesheet" href="style.css?v=7">
+    <script src="site.js?v=7" defer></script>
 </head>
 <body>
 
@@ -55,7 +55,7 @@
         <span class="eyebrow">Photo d'identité</span>
         <h1 class="page-title">Photo d'identité pour nouveau-né</h1>
         <p class="lead">
-            Besoin de photos d'identité pour votre nouveau-né de moins de 3 mois ? Prenez vous-même la photo, envoyez-la nous et nous nous occupons du reste.
+            Besoin de photos d'identité pour votre nouveau-né de moins de 3 mois ? Prenez vous-même la photo, envoyez-la nous par e-mail et nous nous occupons du reste. Venez ensuite la chercher au magasin après avoir reçu notre e-mail de confirmation.
         </p>
     </header>
 
@@ -72,16 +72,29 @@
         </div>
     </section>
 
-    <div class="reminder-box">
-        💡 <strong>Rappel :</strong> Attendez notre e-mail de confirmation avant de vous déplacer.
-    </div>
-
     <div class="gallery">
         <img src="image/bebe1.jpg" alt="Exemple de photo d'identité de bébé 1">
         <img src="image/bebe2.jpg" alt="Exemple de photo d'identité de bébé 2">
     </div>
 
-    <!-- je dois ajouter le formulaire dans WordPress -->
+    <section class="card-da send-box" aria-labelledby="titre-envoi">
+        <span class="pill filled">Envoyer la photo</span>
+        <h2 id="titre-envoi">Envoyez-nous la photo de bébé</h2>
+        <p>Pas de formulaire à remplir : nous avons préparé le message pour vous.</p>
+        <ol class="send-steps"><li>Cliquez sur un des boutons : un message déjà rédigé s'ouvre, adressé à Espace Image.</li><li>Complétez les quelques lignes du message.</li><li><strong>Joignez la photo</strong> (trombone 📎 ou « Pièce jointe »), puis envoyez.</li></ol>
+        <div class="send-actions">
+            <a class="btn btn-primary" href="mailto:info@espaceimage.be?subject=Photo%20d%27identit%C3%A9%20nouveau-n%C3%A9&amp;body=Bonjour%20Espace%20Image%2C%0A%0AVoici%20la%20photo%20de%20mon%20b%C3%A9b%C3%A9%20%28moins%20de%203%20mois%29%20pour%20ses%20photos%20d%27identit%C3%A9.%0A%0ANom%20et%20pr%C3%A9nom%20du%20b%C3%A9b%C3%A9%20%3A%0ANom%20et%20pr%C3%A9nom%20du%20parent%20%3A%0AT%C3%A9l%C3%A9phone%20%3A%0APour%20quel%20document%20%28carte%20d%27identit%C3%A9%2C%20passeport%E2%80%A6%29%20%3A%0ARemarque%20%C3%A9ventuelle%20%3A%0A%0ALa%20photo%20est%20jointe%20%C3%A0%20ce%20message.%0A%0AMerci%20et%20%C3%A0%20bient%C3%B4t%20%21"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg> Avec mon application mail</a>
+            <a class="btn btn-outline" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=info%40espaceimage.be&amp;su=Photo%20d%27identit%C3%A9%20nouveau-n%C3%A9&amp;body=Bonjour%20Espace%20Image%2C%0A%0AVoici%20la%20photo%20de%20mon%20b%C3%A9b%C3%A9%20%28moins%20de%203%20mois%29%20pour%20ses%20photos%20d%27identit%C3%A9.%0A%0ANom%20et%20pr%C3%A9nom%20du%20b%C3%A9b%C3%A9%20%3A%0ANom%20et%20pr%C3%A9nom%20du%20parent%20%3A%0AT%C3%A9l%C3%A9phone%20%3A%0APour%20quel%20document%20%28carte%20d%27identit%C3%A9%2C%20passeport%E2%80%A6%29%20%3A%0ARemarque%20%C3%A9ventuelle%20%3A%0A%0ALa%20photo%20est%20jointe%20%C3%A0%20ce%20message.%0A%0AMerci%20et%20%C3%A0%20bient%C3%B4t%20%21" target="_blank" rel="noopener" data-external="Gmail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M4 6l8 7 8-7"/></svg> Avec Gmail</a>
+        </div>
+        <p class="send-fallback">Les boutons ne fonctionnent pas ? Écrivez simplement à
+            <a href="mailto:info@espaceimage.be">info@espaceimage.be</a>
+            <button type="button" class="copy-mail" data-copy="info@espaceimage.be">Copier l'adresse</button>
+            en joignant votre photo.</p>
+    </section>
+
+    <div class="reminder-box">
+        💡 <strong>Rappel :</strong> Attendez notre e-mail de confirmation avant de vous déplacer.
+    </div>
 
 </main>
 
