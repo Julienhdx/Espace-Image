@@ -3,7 +3,7 @@
    Même DA (crème + bleu, Playfair, pilules) en version
    plus douce, plus lisible et un peu plus moderne.
    Quand tu modifies ce fichier, augmente le numéro "?v="
-   dans les pages HTML (style.css?v=4 → ?v=5…).
+   dans les pages HTML (style.css?v=5 → ?v=6…).
    ========================================================= */
 
 :root {
@@ -918,8 +918,14 @@ h1, h2, h3 {
     .menu-toggle { display: inline-flex; }
     .nav-brand-name { display: inline; }
 
+    /* Menu téléphone : se déroule en douceur (ouverture et fermeture) */
     .nav-links {
-        display: none;
+        display: flex;
+        visibility: hidden;
+        opacity: 0;
+        clip-path: inset(0 0 100% 0);
+        transform: translateY(-8px);
+        transition: clip-path .4s cubic-bezier(.2,.7,.2,1), opacity .3s ease, transform .4s cubic-bezier(.2,.7,.2,1), visibility 0s linear .4s;
         position: absolute;
         top: 100%;
         left: 0;
@@ -933,7 +939,31 @@ h1, h2, h3 {
         max-height: calc(100vh - 78px);
         overflow-y: auto;
     }
-    .navbar.menu-open .nav-links { display: flex; }
+    .navbar.menu-open .nav-links {
+        visibility: visible;
+        opacity: 1;
+        clip-path: inset(0 0 -40px 0); /* laisse passer l'ombre */
+        transform: none;
+        transition: clip-path .45s cubic-bezier(.2,.7,.2,1), opacity .25s ease, transform .45s cubic-bezier(.2,.7,.2,1), visibility 0s;
+    }
+    /* Les liens arrivent l'un après l'autre */
+    .nav-links > li {
+        opacity: 0;
+        transform: translateY(-6px);
+        transition: opacity .25s ease, transform .3s ease;
+    }
+    .navbar.menu-open .nav-links > li { opacity: 1; transform: none; }
+    .navbar.menu-open .nav-links > li:nth-child(1) { transition-delay: .06s; }
+    .navbar.menu-open .nav-links > li:nth-child(2) { transition-delay: .11s; }
+    .navbar.menu-open .nav-links > li:nth-child(3) { transition-delay: .16s; }
+    .navbar.menu-open .nav-links > li:nth-child(4) { transition-delay: .21s; }
+    .navbar.menu-open .nav-links > li:nth-child(5) { transition-delay: .26s; }
+
+    /* Icône du bouton Menu : les 3 traits se transforment en croix */
+    .menu-toggle svg path { transition: transform .35s cubic-bezier(.2,.7,.2,1), opacity .2s ease; transform-origin: 12px 12px; }
+    .navbar.menu-open .menu-toggle .l1 { transform: translateY(5px) rotate(45deg); }
+    .navbar.menu-open .menu-toggle .l2 { opacity: 0; transform: scaleX(0); }
+    .navbar.menu-open .menu-toggle .l3 { transform: translateY(-5px) rotate(-45deg); }
 
     .nav-links > li > a,
     .nav-links .dropbtn {
@@ -1037,12 +1067,19 @@ h1, h2, h3 {
 }
 
 /* 2. Bande de pellicule qui défile (accueil) */
+/* Cadre pleine largeur qui coupe ce qui dépasse : évite que le site
+   devienne plus large que l'écran (zoom sur iPhone) */
+.film-strip-wrap {
+    overflow: hidden;
+    margin: -18px calc(50% - 50vw) 26px;
+    padding: 18px 0;
+}
 .film-strip {
     position: relative;
     overflow: hidden;
     background: var(--blue-brand);
     border-radius: 6px;
-    margin: 0 calc(50% - 50vw - 30px) 44px;
+    margin: 0 -30px;
     padding: 22px 0;
     transform: rotate(-1.2deg);
     box-shadow: var(--shadow);
@@ -1182,7 +1219,8 @@ body .footer-brand-year.reveal { transform: rotate(-6deg) translateX(-14px); cli
 body .footer-brand-year.reveal.is-visible { clip-path: inset(0 0 0 0); transform: rotate(-6deg); }
 
 @media (max-width: 760px) {
-    .film-strip { margin-bottom: 32px; padding: 20px 0; }
+    .film-strip-wrap { margin-bottom: 14px; }
+    .film-strip { padding: 20px 0; }
     .film-track span { font-size: .85rem; gap: 40px; padding: 0 20px; }
 }
 
