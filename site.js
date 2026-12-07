@@ -83,6 +83,41 @@
             if (e.key === 'Escape' && box.classList.contains('open')) hide();
         });
     }
+    /* Liens vers un service externe (Google Maps…) : on prévient avant de quitter le site */
+    var leaving = document.querySelectorAll('a[data-external]');
+    if (leaving.length && typeof HTMLDialogElement === 'function') {
+        var dlg = document.createElement('dialog');
+        dlg.className = 'leave-dialog';
+        dlg.setAttribute('aria-labelledby', 'leave-title');
+        dlg.innerHTML =
+            '<span class="eyebrow">Lien externe</span>' +
+            '<h2 id="leave-title">Vous quittez le site</h2>' +
+            '<p>Ce lien ouvre <strong class="leave-name"></strong>, un service externe. ' +
+            'Il peut utiliser des cookies et collecter des données selon ses propres règles.</p>' +
+            '<div class="leave-actions">' +
+            '<button type="button" class="btn btn-outline leave-cancel">Annuler</button>' +
+            '<a class="btn btn-primary leave-go" target="_blank" rel="noopener">Continuer</a>' +
+            '</div>';
+        document.body.appendChild(dlg);
+        var go = dlg.querySelector('.leave-go');
+        dlg.querySelector('.leave-cancel').addEventListener('click', function () { dlg.close(); });
+        go.addEventListener('click', function () { dlg.close(); });
+        /* clic à côté de la fenêtre = annuler */
+        dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+
+        leaving.forEach(function (a) {
+            a.addEventListener('click', function (e) {
+                e.preventDefault();
+                var name = a.getAttribute('data-external');
+                dlg.querySelector('.leave-name').textContent = name;
+                go.href = a.href;
+                go.textContent = 'Continuer vers ' + name;
+                dlg.showModal();
+                dlg.querySelector('.leave-cancel').focus();
+            });
+        });
+    }
+
     /* ---------- Animations ---------- */
     var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -91,6 +126,22 @@
         var onScroll = function () { navbar.classList.toggle('scrolled', window.scrollY > 40); };
         window.addEventListener('scroll', onScroll, { passive: true });
         onScroll();
+    }
+
+    /* Plan : l'épingle tombe en place quand le plan devient visible */
+    var plan = document.querySelector('.map-plan');
+    if (plan && !calm && 'IntersectionObserver' in window) {
+        plan.classList.add('pin-wait');
+        var pinObs = new IntersectionObserver(function (entries) {
+            if (entries[0].isIntersecting) {
+                setTimeout(function () {
+                    plan.classList.remove('pin-wait');
+                    plan.classList.add('pin-in');
+                }, 350);
+                pinObs.disconnect();
+            }
+        }, { threshold: 0.4 });
+        pinObs.observe(plan);
     }
 
     /* Les blocs apparaissent en douceur pendant le défilement */
