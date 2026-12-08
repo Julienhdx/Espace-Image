@@ -34,7 +34,8 @@ RewriteRule ^pack-naissance-grossesse/?$                       https://www.espac
 RewriteRule ^photo-didentite-pour-nouveau-ne/?$                https://www.espaceimage.be/photo-bebe.html              [R=301,L]
 RewriteRule ^photos-didentite-a-domicile-et-en-residence/?$    https://www.espaceimage.be/photo-domicile.html          [R=301,L]
 RewriteRule ^tarifs-photo-didentite/?$                         https://www.espaceimage.be/Tarifs-photo-identite.html   [R=301,L]
-RewriteRule ^tarifs/?$                                         https://www.espaceimage.be/Tarifs-tirage.html           [R=301,L]
+RewriteRule ^tarifs/?$                                         https://www.espaceimage.be/docs/liste-de-prix-espace-image-2026.pdf [R=301,L]
+RewriteRule ^wp-content/uploads/.*Liste-de-prix.*\.pdf$        https://www.espaceimage.be/docs/liste-de-prix-espace-image-2026.pdf [R=301,NC,L]
 RewriteRule ^transfert-video/?$                                https://www.espaceimage.be/transfert.html               [R=301,L]
 
 # Pages techniques de WordPress -> accueil ou plan du site
