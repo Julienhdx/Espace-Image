@@ -1,0 +1,71 @@
+# =========================================================
+#  ESPACE IMAGE — réglages du serveur (O2Switch / Apache)
+#  Ce fichier remplace celui de WordPress.
+# =========================================================
+
+# Page d'accueil et page d'erreur
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+# Ne jamais afficher la liste des fichiers d'un dossier
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# --- 1. Toujours la même adresse : https://www.espaceimage.be ---
+RewriteCond %{HTTP_HOST} ^espaceimage\.be$ [NC]
+RewriteRule ^(.*)$ https://www.espaceimage.be/$1 [R=301,L]
+
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteCond %{HTTP_HOST} ^www\.espaceimage\.be$ [NC]
+RewriteRule ^(.*)$ https://www.espaceimage.be/$1 [R=301,L]
+
+# --- 2. Anciennes adresses WordPress -> nouvelles pages ---
+RewriteRule ^contact/?$                                        https://www.espaceimage.be/#titre-contact               [R=301,NE,L]
+RewriteRule ^horaire/?$                                        https://www.espaceimage.be/#titre-horaires              [R=301,NE,L]
+RewriteRule ^infos/?$                                          https://www.espaceimage.be/                             [R=301,L]
+RewriteRule ^studio-photo/?$                                   https://www.espaceimage.be/studio.html                  [R=301,L]
+RewriteRule ^pack-classique/?$                                 https://www.espaceimage.be/pack-classique.html          [R=301,L]
+RewriteRule ^pack-boule-de-poils/?$                            https://www.espaceimage.be/pack-boule-de-poils.html     [R=301,L]
+RewriteRule ^pack-professionnel/?$                             https://www.espaceimage.be/pack-professionnel.html      [R=301,L]
+RewriteRule ^pack-naissance-grossesse/?$                       https://www.espaceimage.be/pack-naissance.html          [R=301,L]
+RewriteRule ^photo-didentite-pour-nouveau-ne/?$                https://www.espaceimage.be/photo-bebe.html              [R=301,L]
+RewriteRule ^photos-didentite-a-domicile-et-en-residence/?$    https://www.espaceimage.be/photo-domicile.html          [R=301,L]
+RewriteRule ^tarifs-photo-didentite/?$                         https://www.espaceimage.be/Tarifs-photo-identite.html   [R=301,L]
+RewriteRule ^tarifs/?$                                         https://www.espaceimage.be/Tarifs-tirage.html           [R=301,L]
+RewriteRule ^transfert-video/?$                                https://www.espaceimage.be/transfert.html               [R=301,L]
+
+# Pages techniques de WordPress -> accueil ou plan du site
+RewriteRule ^(category|author)/                                https://www.espaceimage.be/                             [R=301,L]
+RewriteRule ^(comments/)?feed/?$                               https://www.espaceimage.be/                             [R=301,L]
+RewriteRule ^wp-sitemap.*\.xml$                                https://www.espaceimage.be/sitemap.xml                  [R=301,L]
+</IfModule>
+
+# --- 3. Sécurité ---
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# --- 4. Rapidité : compression et mise en cache ---
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/css application/javascript text/javascript image/svg+xml application/xml text/plain
+</IfModule>
+
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresDefault "access plus 1 hour"
+    ExpiresByType text/html "access plus 0 seconds"
+    ExpiresByType text/css "access plus 1 year"
+    ExpiresByType application/javascript "access plus 1 year"
+    ExpiresByType text/javascript "access plus 1 year"
+    ExpiresByType image/jpeg "access plus 1 month"
+    ExpiresByType image/png "access plus 1 month"
+    ExpiresByType image/webp "access plus 1 month"
+    ExpiresByType image/svg+xml "access plus 1 month"
+    ExpiresByType image/x-icon "access plus 1 month"
+    ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>
